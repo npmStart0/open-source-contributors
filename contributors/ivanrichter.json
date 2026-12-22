@@ -1,0 +1,14 @@
+{
+  "username": "ivanrichter",
+  "name": "Ivan Richter",
+  "bio": "I work on Google Cloud infrastructure and data pipelines at Anriku. Our homepage says Keep Moving. Getting the clouds behind those two words to move took a few thousand lines of WGSL.",
+  "skills": [
+    "Google Cloud",
+    "Data Engineering",
+    "Pulumi",
+    "TypeScript",
+    "Rust",
+    "WebGPU",
+    "WGSL"
+  ]
+}
